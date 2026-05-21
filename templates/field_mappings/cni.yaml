@@ -1,0 +1,8 @@
+# Mapping champs Pydantic CNIData → noms de champs AcroForm dans fiche_client.pdf
+nom: client_nom
+prenom: client_prenom
+date_naissance: client_date_naissance
+lieu_naissance: client_lieu_naissance
+numero: cni_numero
+date_expiration: cni_date_expiration
+nationalite: client_nationalite

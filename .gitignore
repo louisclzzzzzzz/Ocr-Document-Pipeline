@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# PaddleOCR model cache
+~/.paddleocr/
+paddle_model/
+
+# Environment & secrets
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# R
+.Rhistory
+.RData
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Outputs
+/tmp/doc_pipeline/
+outputs/
+
+# Claude Code
+.claude/
+graphify-out/

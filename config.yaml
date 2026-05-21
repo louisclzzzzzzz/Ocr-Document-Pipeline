@@ -1,0 +1,62 @@
+llm:
+  backend: ollama          # ollama | openai | anthropic
+  model: gemma4:latest
+  temperature: 0
+  base_url: http://localhost:11434
+  timeout: 120
+
+ocr:
+  engine: paddleocr        # paddleocr | doctr
+  lang: fr
+  use_gpu: false           # false sur M4 CPU, true si CUDA disponible
+
+classification:
+  keyword_threshold: 0.6   # score en dessous duquel on bascule sur LLM
+  keywords:
+    CNI:
+      - "carte nationale d'identité"
+      - "carte nationale d identite"
+      - "nationalité française"
+      - "république française"
+      - "IDFRA"
+      - "date d'expiration"
+    RIB:
+      - "relevé d'identité bancaire"
+      - "relevé d identité bancaire"
+      - "IBAN"
+      - "BIC"
+      - "domiciliation"
+      - "titulaire du compte"
+    JUSTIFICATIF_DOMICILE:
+      - "facture"
+      - "quittance de loyer"
+      - "avis d'imposition"
+      - "électricité"
+      - "eau"
+      - "gaz"
+      - "téléphone"
+      - "internet"
+      - "EDF"
+      - "ENGIE"
+      - "Orange"
+      - "Free"
+      - "SFR"
+      - "Bouygues"
+      - "Veolia"
+
+pipeline:
+  confidence_threshold: 0.85
+  temp_dir: /tmp/doc_pipeline
+
+pdf:
+  template_dir: templates
+  output_dir: /tmp/doc_pipeline/output
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  max_upload_size_mb: 10
+
+logging:
+  level: INFO
+  mask_sensitive: true     # RGPD : masque IBAN, numéros CNI dans les logs

@@ -1,0 +1,6 @@
+# Mapping champs Pydantic RIBData → noms de champs AcroForm dans fiche_client.pdf
+titulaire: client_nom_complet
+iban: rib_iban
+bic: rib_bic
+banque: rib_banque
+domiciliation: rib_domiciliation
